@@ -33,7 +33,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 ## Credentials
 
-Sign up and get API KEY from [here](https://aistudio.oxylabs.io/settings/api-key)
+Sign up and get API KEY from [here](https://aistudio.oxylabs.io/settings/api-key?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-ai-studio&groupid=877)
 
 ## Compatibility
 
@@ -41,7 +41,7 @@ node was tested against version `1.100.1`.
 
 ## Resources
 
-The node includes four resources: Scraper, Crawler, Browser Agent, and Search. These correspond directly to the same applications available in Oxylabs AI Studio’s [web apps](https://aistudio.oxylabs.io/apps).
+The node includes four resources: Scraper, Crawler, Browser Agent, and Search. These correspond directly to the same applications available in Oxylabs AI Studio’s [web apps](https://aistudio.oxylabs.io/apps?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-ai-studio&groupid=877).
 
 The parameters are nearly identical to those offered by the official SDKs ([Javscript](https://www.npmjs.com/package/oxylabs-ai-studio) and [Python](https://pypi.org/project/oxylabs-ai-studio/)).
 
